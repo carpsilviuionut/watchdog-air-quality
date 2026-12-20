@@ -4,7 +4,7 @@ Actualizat: 20.12.2026. Autoritate contractantă: Municipiul Craiova, CUI 441721
 
 Urmărim măsurile din [proiectul planului integrat 2020–2024](https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=) și investițiile complementare, inclusiv cele realizate independent de aprobarea planului. Corespondența tematică nu dovedește că planul a fost aprobat, că achiziția a fost realizată în temeiul lui sau că emisiile au scăzut efectiv.
 
-Date pentru interfața publică: [achizitii.json](achizitii.json).
+**Registru în curs de completare.** Acesta este documentul de referință pentru cititori; sursa unică de date pentru interfață este [achizitii.json](achizitii.json). Câmpurile necunoscute apar ca „Neconfirmat”, nu zero. Sursele directe se afișează pentru fiecare poziție.
 
 ## Sinteză
 
@@ -16,7 +16,7 @@ Date pentru interfața publică: [achizitii.json](achizitii.json).
 | ACQ-004 | 2021 | 30 autobuze electrice și 37 stații (30 lente, 7 rapide) | BMC Truck & Bus | 61.590.000 |
 | ACQ-005 | 2024 | 22 autobuze electrice și 30 stații (22 lente, 8 rapide) | Karsan Otomotiv Sanayi ve Ticaret A.S. | 57.750.000 |
 | ACQ-006 | 2025 | 45 stații de reîncărcare pentru autoturisme electrice, cu montaj | Next Generation Technologies SRL | 3.343.348 |
-| | | **Total șase poziții** | | **368.747.238** |
+| | | **Total valori inițiale identificate (6 poziții)** | | **368.747.238** |
 
 Totalul este suma valorilor inițiale raportate, nu suma plătită și nici bugetul total al planului. Anul 2019 pentru diesel este anul documentării livrărilor, nu o dată contractuală exactă. Rezerva de ajustare nu se adună automat la total.
 
@@ -28,7 +28,8 @@ Totalul este suma valorilor inițiale raportate, nu suma plătită și nici buge
 - Finanțare: Credit BERD.
 - Legătura cu planul: M4 — corespondență directă cu obiectul; contract anterior planului.
 - Stadiu: Livrări documentate din 2019; recepția finală de verificat.
-- Suma finală plătită și impactul măsurat: neconfirmate.
+- Ajustările efectiv aplicate, valoarea contractuală finală, suma finală plătită și impactul măsurat: neconfirmate.
+- Identificator SEAP, fișă individuală Transparenta.eu și contract integral: neconfirmate.
 
 Surse:
 - [document municipal, referință anterioară](https://primariacraiova.ro/pozearticole/userfiles/files/Binder1%282088%29.pdf#page=14)
@@ -42,7 +43,8 @@ Surse:
 - Finanțare: POR 2014–2020, MOTRIC-A, SMIS 129337.
 - Legătura cu planul: M5 — corespondență directă.
 - Stadiu: Livrarea autobuzelor raportată finalizată în 2021; recepții ale stațiilor documentate în 2023; plăți finale de verificat.
-- Suma finală plătită și impactul măsurat: neconfirmate.
+- Ajustările efectiv aplicate, valoarea contractuală finală, suma finală plătită și impactul măsurat: neconfirmate.
+- Identificator SEAP, fișă individuală Transparenta.eu și contract integral: neconfirmate.
 
 Surse:
 - [document municipal, contract](https://primariacraiova.ro/uploads/articole/attachments/66c8645d5f9aa076690750.pdf#page=185)
@@ -57,7 +59,8 @@ Surse:
 - Finanțare: Fonduri europene; schema exactă și contribuția locală de verificat.
 - Legătura cu planul: M2 — componenta achiziție tramvaie; nu demonstrează realizarea celorlalte componente.
 - Stadiu: Bunuri înscrise în documentația HCL 118/2024; plăți finale neconfirmate.
-- Suma finală plătită și impactul măsurat: neconfirmate.
+- Ajustările efectiv aplicate, valoarea contractuală finală, suma finală plătită și impactul măsurat: neconfirmate.
+- Identificator SEAP, fișă individuală Transparenta.eu și contract integral: neconfirmate.
 - Rezervă bugetară de ajustare: 35.972.000 lei (HCL 511/2023).
 - Valoarea de inventar recalculată conform HCL 118/2024: 184.088.880,65 lei fără TVA, respectiv 219.065.767,97 lei cu TVA; distinctă de rezerva și de plățile efective.
 
@@ -74,7 +77,8 @@ Surse:
 - Finanțare: POR 2014–2020, SMIS 129426.
 - Legătura cu planul: Investiție complementară M5; nu se confundă cu cele 16 Solaris.
 - Stadiu: Recepții și inventariere documentate în 2023; ajustări și plăți finale de reconciliat.
-- Suma finală plătită și impactul măsurat: neconfirmate.
+- Ajustările efectiv aplicate, valoarea contractuală finală, suma finală plătită și impactul măsurat: neconfirmate.
+- Identificator SEAP, fișă individuală Transparenta.eu și contract integral: neconfirmate.
 
 Surse:
 - [date achiziții](https://licitor.ro/licitatie/17815236)
@@ -84,14 +88,15 @@ Surse:
 
 ## ACQ-005 — 22 autobuze electrice și 30 stații (22 lente, 8 rapide)
 
-- Furnizor: Karsan Otomotiv Sanayi ve Ticaret A.S..
+- Furnizor: Karsan Otomotiv Sanayi ve Ticaret A.S.
 - Valoare inițială fără TVA: 57.750.000 lei.
 - Valoare estimată fără TVA: 57.936.169 lei.
 - Contract: număr neidentificat; data exactă neconfirmată.
 - Finanțare: PNRR, de reconciliat cu contractul de finanțare.
 - Legătura cu planul: Investiție ulterioară complementară M5.
 - Stadiu: Atribuire identificată; punerea în circulație raportată anterior pentru 2025, documentele de recepție și plățile rămân de verificat.
-- Suma finală plătită și impactul măsurat: neconfirmate.
+- Ajustările efectiv aplicate, valoarea contractuală finală, suma finală plătită și impactul măsurat: neconfirmate.
+- Identificator SEAP, fișă individuală Transparenta.eu și contract integral: neconfirmate.
 
 Surse:
 - [date achiziții, estimare și atribuire](https://licitatii.app/licitatii/achizitie-22-autobuze-electrice-noi-de-calatori-operabile-in-conditii-de-ses-22-statii-de-incarcare-lenta-si-8-statii-de-incarcare-rapida/0b745fd2-883a-4493-8481-1ce4ef52d677/)
@@ -105,7 +110,8 @@ Surse:
 - Finanțare: PNRR, proiect C10-I4-117; contract de finanțare de verificat.
 - Legătura cu planul: Investiție complementară M6; nu confirmă identitatea cu cele 9 stații inițiale.
 - Stadiu: Atribuire identificată; montaj, punere în funcțiune și plăți de verificat.
-- Suma finală plătită și impactul măsurat: neconfirmate.
+- Ajustările efectiv aplicate, valoarea contractuală finală, suma finală plătită și impactul măsurat: neconfirmate.
+- Identificator SEAP, fișă individuală Transparenta.eu și contract integral: neconfirmate.
 
 Surse:
 - [date achiziții](https://licitatii.app/licitatii/achizitie-cu-montaj-45-statii-de-reincarcare-vehicule-electrice-in-municipiul-craiova-in-cadrul-proiectului-nr-c10-i4-117-intitulat-document-de-panificare-urbana-in-format-digital-pentru-municipiul-craiova-pug-craiova/f896b252-adbd-473b-b09c-d642ef8e427e/)

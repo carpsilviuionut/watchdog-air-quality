@@ -31,7 +31,26 @@
       ],
       "final_paid_ron": null,
       "measured_pollution_reduction": null,
-      "seap_award_id": null
+      "seap_award_id": null,
+      "year_basis": "delivery_reference_year",
+      "plan_relation_type": "direct_scope_preexisting_contract",
+      "plan_relation_qualification": "Corespondența cu o măsură propusă nu demonstrează atribuirea în temeiul planului, aprobarea acestuia sau reducerea poluării.",
+      "estimated_value_ron_excl_vat": null,
+      "adjustment_budget_ron_excl_vat": null,
+      "actual_adjustments_ron_excl_vat": null,
+      "final_contract_value_ron_excl_vat": null,
+      "inventory_value_ron_excl_vat": null,
+      "inventory_value_ron_incl_vat": null,
+      "final_paid_vat_basis": null,
+      "transparenta_url": null,
+      "full_contract_url": null,
+      "verification_status": "partial",
+      "remaining_checks": [
+        "recepție finală; data și numărul contractului",
+        "identificator SEAP și fișă individuală Transparenta.eu",
+        "contract integral și acte adiționale",
+        "impact măsurat asupra poluării"
+      ]
     },
     {
       "id": "ACQ-002",
@@ -60,7 +79,26 @@
       ],
       "final_paid_ron": null,
       "measured_pollution_reduction": null,
-      "seap_award_id": null
+      "seap_award_id": null,
+      "year_basis": "contract_date",
+      "plan_relation_type": "direct_scope_match",
+      "plan_relation_qualification": "Corespondența cu o măsură propusă nu demonstrează atribuirea în temeiul planului, aprobarea acestuia sau reducerea poluării.",
+      "estimated_value_ron_excl_vat": null,
+      "adjustment_budget_ron_excl_vat": null,
+      "actual_adjustments_ron_excl_vat": null,
+      "final_contract_value_ron_excl_vat": null,
+      "inventory_value_ron_excl_vat": null,
+      "inventory_value_ron_incl_vat": null,
+      "final_paid_vat_basis": null,
+      "transparenta_url": null,
+      "full_contract_url": null,
+      "verification_status": "partial",
+      "remaining_checks": [
+        "recepția integrală și plățile finale",
+        "identificator SEAP și fișă individuală Transparenta.eu",
+        "contract integral și acte adiționale",
+        "impact măsurat asupra poluării"
+      ]
     },
     {
       "id": "ACQ-003",
@@ -93,7 +131,23 @@
       ],
       "final_paid_ron": null,
       "measured_pollution_reduction": null,
-      "seap_award_id": null
+      "seap_award_id": null,
+      "year_basis": "reference_year",
+      "plan_relation_type": "partial_scope_match",
+      "plan_relation_qualification": "Corespondența cu o măsură propusă nu demonstrează atribuirea în temeiul planului, aprobarea acestuia sau reducerea poluării.",
+      "estimated_value_ron_excl_vat": null,
+      "actual_adjustments_ron_excl_vat": null,
+      "final_contract_value_ron_excl_vat": null,
+      "final_paid_vat_basis": null,
+      "transparenta_url": null,
+      "full_contract_url": null,
+      "verification_status": "partial",
+      "remaining_checks": [
+        "data și numărul contractului; ajustări efective și plăți finale; finanțare exactă",
+        "identificator SEAP și fișă individuală Transparenta.eu",
+        "contract integral și acte adiționale",
+        "impact măsurat asupra poluării"
+      ]
     },
     {
       "id": "ACQ-004",
@@ -126,7 +180,26 @@
       ],
       "final_paid_ron": null,
       "measured_pollution_reduction": null,
-      "seap_award_id": null
+      "seap_award_id": null,
+      "year_basis": "contract_date",
+      "plan_relation_type": "complementary",
+      "plan_relation_qualification": "Corespondența cu o măsură propusă nu demonstrează atribuirea în temeiul planului, aprobarea acestuia sau reducerea poluării.",
+      "estimated_value_ron_excl_vat": null,
+      "adjustment_budget_ron_excl_vat": null,
+      "actual_adjustments_ron_excl_vat": null,
+      "final_contract_value_ron_excl_vat": null,
+      "inventory_value_ron_excl_vat": null,
+      "inventory_value_ron_incl_vat": null,
+      "final_paid_vat_basis": null,
+      "transparenta_url": null,
+      "full_contract_url": null,
+      "verification_status": "partial",
+      "remaining_checks": [
+        "ajustări efective, recepția integrală și plățile finale",
+        "identificator SEAP și fișă individuală Transparenta.eu",
+        "contract integral și acte adiționale",
+        "impact măsurat asupra poluării"
+      ]
     },
     {
       "id": "ACQ-005",
@@ -152,7 +225,25 @@
       ],
       "final_paid_ron": null,
       "measured_pollution_reduction": null,
-      "seap_award_id": null
+      "seap_award_id": null,
+      "year_basis": "award_reference_year",
+      "plan_relation_type": "complementary",
+      "plan_relation_qualification": "Corespondența cu o măsură propusă nu demonstrează atribuirea în temeiul planului, aprobarea acestuia sau reducerea poluării.",
+      "adjustment_budget_ron_excl_vat": null,
+      "actual_adjustments_ron_excl_vat": null,
+      "final_contract_value_ron_excl_vat": null,
+      "inventory_value_ron_excl_vat": null,
+      "inventory_value_ron_incl_vat": null,
+      "final_paid_vat_basis": null,
+      "transparenta_url": null,
+      "full_contract_url": null,
+      "verification_status": "partial",
+      "remaining_checks": [
+        "data și numărul contractului; recepție, plăți și contract de finanțare",
+        "identificator SEAP și fișă individuală Transparenta.eu",
+        "contract integral și acte adiționale",
+        "impact măsurat asupra poluării"
+      ]
     },
     {
       "id": "ACQ-006",
@@ -173,7 +264,26 @@
       ],
       "final_paid_ron": null,
       "measured_pollution_reduction": null,
-      "seap_award_id": null
+      "seap_award_id": null,
+      "year_basis": "award_reference_year",
+      "plan_relation_type": "complementary",
+      "plan_relation_qualification": "Corespondența cu o măsură propusă nu demonstrează atribuirea în temeiul planului, aprobarea acestuia sau reducerea poluării.",
+      "estimated_value_ron_excl_vat": null,
+      "adjustment_budget_ron_excl_vat": null,
+      "actual_adjustments_ron_excl_vat": null,
+      "final_contract_value_ron_excl_vat": null,
+      "inventory_value_ron_excl_vat": null,
+      "inventory_value_ron_incl_vat": null,
+      "final_paid_vat_basis": null,
+      "transparenta_url": null,
+      "full_contract_url": null,
+      "verification_status": "partial",
+      "remaining_checks": [
+        "data și numărul contractului; montaj, punere în funcțiune, plăți și contract de finanțare",
+        "identificator SEAP și fișă individuală Transparenta.eu",
+        "contract integral și acte adiționale",
+        "impact măsurat asupra poluării"
+      ]
     }
   ],
   "open_questions": [
@@ -194,5 +304,16 @@
       "status": "Ultima relatare identificată: evaluare prelungită până la 30 noiembrie 2026; stadiul ulterior neconfirmat",
       "source": "https://craiova.ro/stiri/evaluarea-ofertelor-pentru-20-de-autobuze-electrice-din-craiova-prelungita"
     }
-  ]
+  ],
+  "schema_version": 2,
+  "publication": {
+    "status": "in_completare",
+    "status_label": "Registru în curs de completare",
+    "public_data_source": "achizitii.json",
+    "initial_total_label": "Totalul valorilor inițiale identificate, fără TVA",
+    "total_qualification": "Nu reprezintă plățile efective, valoarea finală a contractelor sau bugetul planului. Nu se adună estimările, rezervele, inventarul și procedurile neatribuite.",
+    "unknown_label": "Neconfirmat",
+    "history_policy": "Păstrează ID-urile și sursele; modificările se documentează în Git. Pentru informații financiare noi păstrează valorile inițiale, iar revizuirile și dovezile se disting explicit.",
+    "publication_qualification": "Date din sursele indicate, cu verificări rămase. Această structură nu confirmă publicarea site-ului."
+  }
 }

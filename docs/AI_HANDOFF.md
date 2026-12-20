@@ -30,3 +30,5 @@ PICA: studiul identifică surse și scenarii, planul stabilește măsuri. Alocă
 - Confirmă contractul studiului, furnizorul, caietul de sarcini, termenele și stadiul planului.
 - Implementează importul, graficele și paginile publice; propunere pentru PICA: /monitorizare/calitatea-aerului/plan-integrat/. Nu este o adresă publicată confirmată.
 - Actualizează documentația când apar decizii noi. Nu rescrie baseline-ul istoric în rulările de rutină; adaugă evenimente și revizuiri în jurnal.
+
+Registrul public de achiziții: `plan-monitorizare/achizitii.json` este sursa unică pentru interfață, iar Markdown este documentația. Marcaj în curs de completare; null = neconfirmat. Păstrează ID-urile, sursele, valorile inițiale și istoricul Git. Nu considera implementarea publică terminată fără test.
