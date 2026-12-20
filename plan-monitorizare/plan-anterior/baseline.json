@@ -1,5 +1,5 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "as_of": "2026-12-20",
   "plan_id": "craiova-pca-2020",
   "title": "Planul de calitate a aerului 2020–2024 / versiunea integrată din 2021 – Craiova",
@@ -38,41 +38,518 @@
     "pm10_allowed_exceedances": 35,
     "year": 2018
   },
-  "measures_status": "Inventar parțial extras din cronologia existentă; nu reprezintă lista integrală a planului.",
+  "measures_status": "Inventar complet M1–M15 din versiunea integrată 2021, secțiunile 6.7.1 și 6.8.1. M1–M10: scenariul de bază; M11–M15: suplimentare în scenariul de proiecție recomandat. Valorile și datele sunt prevăzute în proiect, nu execuție sau efect măsurat.",
   "measures": [
     {
+      "id": "M1",
+      "description": "Modernizarea infrastructurii rutiere: 141 străzi, alei și trotuare, circa 90 km",
+      "scenario": "baza",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2020-01-30",
+      "planned_end": "2024-12-01",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 53000000,
+          "unit": "RON",
+          "scope": "34 străzi",
+          "vat_basis": null
+        },
+        {
+          "amount": 1300000,
+          "unit": "RON",
+          "scope": "107 străzi",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "Buget local",
+      "indicator": "Număr de străzi și km modernizați; etape de proiectare și licitație",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 10,
+        "PM10": 1
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        133
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=133",
+      "planned_intermediate": {
+        "date": "2021-12-30",
+        "target": "Recepția a 34 de străzi; nu dovedește recepția efectivă"
+      },
+      "street_inventory_path": "strazi-m1.json"
+    },
+    {
       "id": "M2",
-      "description": "17 tramvaie și infrastructură",
+      "description": "17 tramvaie de 25 m, 1.400 m cale dublă și prioritate în 9 intersecții",
       "related_procurement_ids": [
         "ACQ-003"
       ],
-      "qualification": "Achiziția tramvaielor nu dovedește realizarea întregii măsuri."
+      "qualification": "Achiziția tramvaielor nu dovedește realizarea întregii măsuri.",
+      "scenario": "baza",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 203069385,
+          "unit": "RON",
+          "scope": "tramvaie",
+          "vat_basis": null
+        },
+        {
+          "amount": 58971744.61,
+          "unit": "RON",
+          "scope": "cale și intersecții",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "POR Axa 4",
+      "indicator": "Tramvaie achiziționate, metri de cale și intersecții integrate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 3,
+        "PM10": 2
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "source_pages": [
+        133,
+        134
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=133"
+    },
+    {
+      "id": "M3",
+      "description": "Modernizarea a 5,166 km de cale dublă de tramvai pe Calea Severinului, zona Cernele de Sus, fazele 1 și 2",
+      "scenario": "baza",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-08-30",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 55917654.03,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "POR Axa 4",
+      "indicator": "Km de cale dublă modernizată",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 2,
+        "PM10": 1
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        134
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=134"
     },
     {
       "id": "M4",
-      "description": "38 autobuze diesel Euro 6",
+      "description": "38 de autobuze diesel Euro 6",
       "related_procurement_ids": [
         "ACQ-001"
       ],
-      "qualification": "Contract anterior planului."
+      "qualification": "Contract anterior planului.",
+      "scenario": "baza",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": null,
+      "planned_end": "2022-12-30",
+      "planned_full_operation": "2023-01-01",
+      "planned_costs": [
+        {
+          "amount": 32127890.02,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "BERD și buget local",
+      "indicator": "Număr autobuze achiziționate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 7,
+        "PM10": 0.5
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "source_pages": [
+        134,
+        135
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=134",
+      "planned_start_source_raw": "30.02.2020",
+      "date_note": "Dată imposibilă în document; nu a fost corectată arbitrar."
     },
     {
       "id": "M5",
-      "description": "16 autobuze electrice și 20 de stații de încărcare",
+      "description": "16 autobuze electrice, 16 stații lente și 4 rapide",
       "related_procurement_ids": [
         "ACQ-002",
         "ACQ-004",
         "ACQ-005"
       ],
-      "qualification": "ACQ-002 corespunde direct; ACQ-004 și ACQ-005 sunt complementare."
+      "qualification": "ACQ-002 corespunde direct; ACQ-004 și ACQ-005 sunt complementare.",
+      "scenario": "baza",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-02-01",
+      "planned_end": "2023-11-30",
+      "planned_full_operation": "2023-11-30",
+      "planned_costs": [
+        {
+          "amount": 57541310.4,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "POR Axa 4 și buget local",
+      "indicator": "Autobuze și stații lente/rapide achiziționate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 20,
+        "PM10": 1
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "source_pages": [
+        135
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=135"
     },
     {
       "id": "M6",
-      "description": "9 stații pentru autoturisme electrice",
+      "description": "9 stații de reîncărcare pentru autoturisme electrice",
       "related_procurement_ids": [
         "ACQ-006"
       ],
-      "qualification": "Cele 45 de stații din ACQ-006 sunt complementare; identitatea cu cele 9 stații nu este confirmată."
+      "qualification": "Cele 45 de stații din ACQ-006 sunt complementare; identitatea cu cele 9 stații nu este confirmată.",
+      "scenario": "baza",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 2137665.05,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "AFM",
+      "indicator": "Număr stații amplasate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 7.5,
+        "PM10": 0.6
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "source_pages": [
+        135,
+        136
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=135"
+    },
+    {
+      "id": "M7",
+      "description": "Reabilitarea termică a 18 blocuri, 401 apartamente",
+      "scenario": "baza",
+      "sector": "eficienta_energetica",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-11-30",
+      "planned_full_operation": "2024-11-30",
+      "planned_costs": [
+        {
+          "amount": 15914865.24,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "POR Axa 3.A",
+      "indicator": "Blocuri și apartamente reabilitate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 1,
+        "PM10": 0.2
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        136
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=136"
+    },
+    {
+      "id": "M8",
+      "description": "Reabilitarea energetică a grădinițelor Elena Farago (Creșa 8), Floare Albastră (Creșa 3) și Piticot (Creșa 5)",
+      "scenario": "baza",
+      "sector": "eficienta_energetica",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-03-30",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 12000747.35,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "POR Axa 3.B",
+      "indicator": "Număr creșe și grădinițe reabilitate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 0.3,
+        "PM10": 0.02
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        136,
+        137
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=136"
+    },
+    {
+      "id": "M9",
+      "description": "Reabilitarea termică a Spitalului Clinic Victor Babeș",
+      "scenario": "baza",
+      "sector": "eficienta_energetica",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-03-30",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 20688226.98,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "POR Axa 3.B",
+      "indicator": "Procent lucrări realizate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 0.3,
+        "PM10": 0.02
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        137
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=137"
+    },
+    {
+      "id": "M10",
+      "description": "Modernizarea a 3.921 m de rețele de agent termic",
+      "scenario": "baza",
+      "sector": "eficienta_energetica",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 26015325,
+          "unit": "RON",
+          "scope": "proiect",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "Buget de stat și local",
+      "indicator": "Metri de rețea modernizați",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 10,
+        "PM10": 1.5
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        137,
+        138
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=137"
+    },
+    {
+      "id": "M11",
+      "description": "Plantarea a circa 1.000 de arbori pe an",
+      "scenario": "proiectie_suplimentara",
+      "sector": "spatii_verzi",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 240000,
+          "unit": "RON/an",
+          "scope": "cost anual",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "Buget local",
+      "indicator": "Procent din ținta anuală de plantare și suprafață",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 0.3,
+        "PM10": 1.5
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        142
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=142"
+    },
+    {
+      "id": "M12",
+      "description": "Extinderea anuală cu 10% a suprafețelor măturate și spălate mecanizat, fără aspirare",
+      "scenario": "proiectie_suplimentara",
+      "sector": "salubrizare",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": null,
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 4200000,
+          "unit": "RON/an",
+          "scope": "cost anual",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "Buget local",
+      "indicator": "Procent suprafață salubrizată",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": null,
+        "PM10": 5
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        142
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=142",
+      "planned_end_note": "Măsură permanentă; NOx necuantificat în fișa măsurii."
+    },
+    {
+      "id": "M13",
+      "description": "Colectarea sezonieră a deșeurilor vegetale din gospodării și predarea la compostare",
+      "scenario": "proiectie_suplimentara",
+      "sector": "deseuri",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [],
+      "planned_funding": null,
+      "indicator": "Cantitate de deșeu vegetal colectat și predat",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 0.5,
+        "PM10": 0.5
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        142,
+        143
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=142",
+      "cost_note": "Cost neestimat în plan."
+    },
+    {
+      "id": "M14",
+      "description": "Două parcări supraterane multietajate, circa 430 de locuri în zona Pieței Centrale",
+      "scenario": "proiectie_suplimentara",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2021-01-01",
+      "planned_end": "2024-12-30",
+      "planned_full_operation": "2024-12-30",
+      "planned_costs": [
+        {
+          "amount": 140000,
+          "unit": "RON",
+          "scope": "studiu de fezabilitate",
+          "vat_basis": null
+        },
+        {
+          "amount": 3600000,
+          "unit": "EUR",
+          "scope": "proiectare și execuție",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "Buget local; pentru execuție și alte surse",
+      "indicator": "Procent lucrări realizate",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 15,
+        "PM10": 1
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        143
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=143"
+    },
+    {
+      "id": "M15",
+      "description": "Semaforizare adaptivă la intersecția Brestei–Pelendava, detecție vehicule și integrare în controlul traficului",
+      "scenario": "proiectie_suplimentara",
+      "sector": "transport",
+      "responsible": "Primarul Municipiului Craiova",
+      "planned_start": "2020-09-07",
+      "planned_end": "2023-06-30",
+      "planned_full_operation": "2023-12-31",
+      "planned_costs": [
+        {
+          "amount": 1081729.24,
+          "unit": "RON",
+          "scope": "proiectare și execuție",
+          "vat_basis": null
+        }
+      ],
+      "planned_funding": "Buget local",
+      "indicator": "Procent realizare instalație",
+      "estimated_reduction_tonnes_per_year": {
+        "NOx": 15,
+        "PM10": 1
+      },
+      "implementation_status": "neconfirmat_integral",
+      "measured_reduction_tonnes_per_year": null,
+      "related_procurement_ids": [],
+      "source_pages": [
+        143,
+        144
+      ],
+      "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=143",
+      "planned_intermediate": {
+        "date": "2022-11-30",
+        "target": "Începerea execuției"
+      },
+      "planned_start_note": "Studiu de fezabilitate"
     }
   ],
   "other_proposed_domains": [
@@ -109,5 +586,17 @@
     "https://lexapp.ro/legislatie/program-national-control-poluarii-atmosferice-2023/",
     "https://context.ro/aer-toxic-rapoarte-curate-zeci-de-mii-de-mii-de-morti-din-cauza-poluarii-aerului-iar-autoritatile-fac-tot-posibilul-sa-dam-bine-pe-hartie/"
   ],
-  "limitations": "Sinteză civică a datelor deja documentate, nu textul oficial integral. Nu există o dată confirmată a respingerii formale. Achizițiile independente sau complementare nu dovedesc aprobarea planului, plata finală sau efectul măsurat."
+  "limitations": "Sinteză civică a datelor deja documentate, nu textul oficial integral. Nu există o dată confirmată a respingerii formale. Achizițiile independente sau complementare nu dovedesc aprobarea planului, plata finală sau efectul măsurat.",
+  "measures_source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=",
+  "measures_source_pages": [
+    133,
+    134,
+    135,
+    136,
+    137,
+    138,
+    142,
+    143,
+    144
+  ]
 }

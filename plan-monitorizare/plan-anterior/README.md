@@ -9,4 +9,7 @@ Situație documentată la 20.12.2026. Anul 2018 este referința studiului, nu da
 - [Context.ro – 05.11.2026](https://context.ro/aer-toxic-rapoarte-curate-zeci-de-mii-de-mii-de-morti-din-cauza-poluarii-aerului-iar-autoritatile-fac-tot-posibilul-sa-dam-bine-pe-hartie/)
 - [Cronologia comună](../chronology.jsonl), [achizițiile documentate](../achizitii.md).
 
-Registrul de măsuri din baseline este parțial. Achizițiile sunt independente sau complementare, cu relația față de măsurile propuse documentată separat. Nu sunt arhivate aici copii PDF ale documentelor originale; linkurile indică sursele cunoscute.
+Registrul de măsuri din baseline cuprinde toate cele 15 poziții din versiunea integrată 2021. M1–M10 sunt scenariul de bază, iar M11–M15 se adaugă în scenariul de proiecție recomandat. Termenele, finanțările și reducerile de emisii sunt estimări ale proiectului; implementarea integrală nu este confirmată. Achizițiile sunt independente sau complementare, cu relația față de măsurile propuse documentată separat. Nu sunt arhivate aici copii PDF ale documentelor originale; linkurile indică sursele cunoscute.
+
+## Inventarul străzilor
+[M1 – 107 poziții nominale din bugetul 2020](strazi-m1.json), paginile 11–12. Corespondența exactă cu grupul de 107 din planul 2021 rămâne de verificat. Lista celor 34 nu a fost identificată. Încadrarea pe cartiere și asocierea sesizărilor VCT reprezintă o analiză separată; nu se introduc în monitorizarea automată a senzorilor.

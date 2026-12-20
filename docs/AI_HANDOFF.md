@@ -32,3 +32,5 @@ PICA: studiul identifică surse și scenarii, planul stabilește măsuri. Alocă
 - Actualizează documentația când apar decizii noi. Nu rescrie baseline-ul istoric în rulările de rutină; adaugă evenimente și revizuiri în jurnal.
 
 Registrul public de achiziții: `plan-monitorizare/achizitii.json` este sursa unică pentru interfață, iar Markdown este documentația. Marcaj în curs de completare; null = neconfirmat. Păstrează ID-urile, sursele, valorile inițiale și istoricul Git. Nu considera implementarea publică terminată fără test.
+
+Plan anterior: `plan-monitorizare/plan-anterior/baseline.json` cuprinde M1–M15 (scenarii distincte). `strazi-m1.json` păstrează lista candidată din bugetul 2020, 107 poziții, fără a afirma identitatea cu pachetul planului sau execuția. Lista celor 34 lipsește. Încadrarea pe cartiere și sesizările VCT sunt analiză separată.

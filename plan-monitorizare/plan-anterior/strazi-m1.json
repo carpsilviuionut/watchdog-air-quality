@@ -1,0 +1,1105 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-20",
+  "measure_id": "M1",
+  "plan_id": "craiova-pca-2020",
+  "plan_target": {
+    "street_count": 141,
+    "approx_km": 90,
+    "groups": [
+      {
+        "count": 34,
+        "nominal_list_status": "neidentificata"
+      },
+      {
+        "count": 107,
+        "nominal_list_status": "lista_candidata_din_buget_2020"
+      }
+    ],
+    "source_url": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=#page=133"
+  },
+  "source": {
+    "title": "Bugetul local 2020 – pachet nou 107 străzi (ET/DALI)",
+    "url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf",
+    "pages": [
+      11,
+      12
+    ],
+    "budget_ron": 300000
+  },
+  "relation_to_plan": "Corespondență probabilă după număr și obiect; identitatea integrală a pachetului de 107 din planul 2021 nu este confirmată. Lista bugetară include poziții grupate și propuneri din dezbatere; nu echivalează cu recepția lucrărilor.",
+  "street_entries_count": 107,
+  "neighborhood_mapping_status": "neinceputa; analiza VCT separata",
+  "entries": [
+    {
+      "id": "M1-B2020-001",
+      "source_position": 1,
+      "name_as_published": "Str. Rosmarinilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-002",
+      "source_position": 2,
+      "name_as_published": "Aleea II Bariera Vâlcii",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-003",
+      "source_position": 3,
+      "name_as_published": "Str. Trotușului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-004",
+      "source_position": 4,
+      "name_as_published": "Aleea I Șimnic",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-005",
+      "source_position": 5,
+      "name_as_published": "Str. Agrișului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-006",
+      "source_position": 6,
+      "name_as_published": "Str. Cantonului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-007",
+      "source_position": 7,
+      "name_as_published": "Str. Măslinului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-008",
+      "source_position": 8,
+      "name_as_published": "Str. Prunului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-009",
+      "source_position": 9,
+      "name_as_published": "Str. Viilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-010",
+      "source_position": 10,
+      "name_as_published": "Str. Rodnei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-011",
+      "source_position": 11,
+      "name_as_published": "Str. Viorele",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-012",
+      "source_position": 12,
+      "name_as_published": "Str. Polovragi",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-013",
+      "source_position": 13,
+      "name_as_published": "Str. Postăvarul",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-014",
+      "source_position": 14,
+      "name_as_published": "Str. Călimanului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-015",
+      "source_position": 15,
+      "name_as_published": "Str. Zmeurei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-016",
+      "source_position": 16,
+      "name_as_published": "Str. Bradului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-017",
+      "source_position": 17,
+      "name_as_published": "Str. Bucegi",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-018",
+      "source_position": 18,
+      "name_as_published": "Str. Murelor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-019",
+      "source_position": 19,
+      "name_as_published": "Aleea I Teilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-020",
+      "source_position": 20,
+      "name_as_published": "Aleea 7,8 Teilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-021",
+      "source_position": 21,
+      "name_as_published": "Aleea II Mălinului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-022",
+      "source_position": 22,
+      "name_as_published": "Str. Tudor Arghezi",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-023",
+      "source_position": 23,
+      "name_as_published": "Aleea Tabacu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-024",
+      "source_position": 24,
+      "name_as_published": "Str. Craiovița",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-025",
+      "source_position": 25,
+      "name_as_published": "Str. Cicoarei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-026",
+      "source_position": 26,
+      "name_as_published": "Str. Alexandria",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-027",
+      "source_position": 27,
+      "name_as_published": "Str. Sadu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-028",
+      "source_position": 28,
+      "name_as_published": "Str. Bicaz",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-029",
+      "source_position": 29,
+      "name_as_published": "Str. Drobeta",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-030",
+      "source_position": 30,
+      "name_as_published": "Str. Dobrogea",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-031",
+      "source_position": 31,
+      "name_as_published": "Aleea Râului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-032",
+      "source_position": 32,
+      "name_as_published": "Str. Târnava",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-033",
+      "source_position": 33,
+      "name_as_published": "Str. Tismana",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-034",
+      "source_position": 34,
+      "name_as_published": "Str. Moldova",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-035",
+      "source_position": 35,
+      "name_as_published": "Str. Călărași",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-036",
+      "source_position": 36,
+      "name_as_published": "Str. Teleajenului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-037",
+      "source_position": 37,
+      "name_as_published": "Str. Sulina",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-038",
+      "source_position": 38,
+      "name_as_published": "Str. Giurgiu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-039",
+      "source_position": 39,
+      "name_as_published": "Str. Piatra Neamț",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-040",
+      "source_position": 40,
+      "name_as_published": "Str. Ardeal",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-041",
+      "source_position": 41,
+      "name_as_published": "Str. Dimitrie Bolintineanu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-042",
+      "source_position": 42,
+      "name_as_published": "Str. Pictor Barbu Iscovescu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-043",
+      "source_position": 43,
+      "name_as_published": "Str. Petuniilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-044",
+      "source_position": 44,
+      "name_as_published": "Aleea Sfântul Gheorghe",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-045",
+      "source_position": 45,
+      "name_as_published": "Str. Șoimului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-046",
+      "source_position": 46,
+      "name_as_published": "Str. Henri Barbusse",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-047",
+      "source_position": 47,
+      "name_as_published": "Str. Ecaterina Teodoroiu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-048",
+      "source_position": 48,
+      "name_as_published": "Str. Constantin Gherghina",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-049",
+      "source_position": 49,
+      "name_as_published": "Str. Nufărului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-050",
+      "source_position": 50,
+      "name_as_published": "Str. Albăstrele",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-051",
+      "source_position": 51,
+      "name_as_published": "Str. Giuseppe Verdi",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-052",
+      "source_position": 52,
+      "name_as_published": "Str. Macului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-053",
+      "source_position": 53,
+      "name_as_published": "Str. Castanilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-054",
+      "source_position": 54,
+      "name_as_published": "Str. Mangaliei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-055",
+      "source_position": 55,
+      "name_as_published": "Str. Izvorului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=11",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-056",
+      "source_position": 56,
+      "name_as_published": "Aleea II Căpșunilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-057",
+      "source_position": 57,
+      "name_as_published": "Str. Bâlteni și Alei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-058",
+      "source_position": 58,
+      "name_as_published": "Str. Brestei - trotuare",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-059",
+      "source_position": 59,
+      "name_as_published": "Str. Bușteni",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-060",
+      "source_position": 60,
+      "name_as_published": "Str. Căprioarei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-061",
+      "source_position": 61,
+      "name_as_published": "Str. Nectarului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-062",
+      "source_position": 62,
+      "name_as_published": "Str. Moreni",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-063",
+      "source_position": 63,
+      "name_as_published": "Str. Țicleni",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-064",
+      "source_position": 64,
+      "name_as_published": "Str. Dimitrie Grecescu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-065",
+      "source_position": 65,
+      "name_as_published": "Str. Fragilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-066",
+      "source_position": 66,
+      "name_as_published": "Str. Spiru Haret",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-067",
+      "source_position": 67,
+      "name_as_published": "Str. Poligonului și Alei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-068",
+      "source_position": 68,
+      "name_as_published": "Aleea 1, 2, 3, 4, 5, 6, 7, 8 Fragilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-069",
+      "source_position": 69,
+      "name_as_published": "Str. Ion Budai Deleanu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-070",
+      "source_position": 70,
+      "name_as_published": "Str. Fața Luncii",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-071",
+      "source_position": 71,
+      "name_as_published": "Str. Drăgășani",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-072",
+      "source_position": 72,
+      "name_as_published": "Str. Dorobanților",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-073",
+      "source_position": 73,
+      "name_as_published": "Str. Ineului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-074",
+      "source_position": 74,
+      "name_as_published": "Str. Isvarna",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-075",
+      "source_position": 75,
+      "name_as_published": "Str. Almășului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-076",
+      "source_position": 76,
+      "name_as_published": "Str. Lăstăriș",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-077",
+      "source_position": 77,
+      "name_as_published": "Str. Călmățui",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-078",
+      "source_position": 78,
+      "name_as_published": "Str. Salciei",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-079",
+      "source_position": 79,
+      "name_as_published": "Str. Bistriței",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-080",
+      "source_position": 80,
+      "name_as_published": "Str. Ciucaș",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-081",
+      "source_position": 81,
+      "name_as_published": "Str. Oltului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-082",
+      "source_position": 82,
+      "name_as_published": "Str. Ialomița",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-083",
+      "source_position": 83,
+      "name_as_published": "Str. Rarău",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-084",
+      "source_position": 84,
+      "name_as_published": "Str. Caraiman",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-085",
+      "source_position": 85,
+      "name_as_published": "Str. Vidra",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-086",
+      "source_position": 86,
+      "name_as_published": "Str. Banu Stepan - trotuare",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-087",
+      "source_position": 87,
+      "name_as_published": "Str. Drumul Muntenilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-088",
+      "source_position": 88,
+      "name_as_published": "Str. Drumul Apelor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-089",
+      "source_position": 89,
+      "name_as_published": "Str. Drumul Ungurenilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-090",
+      "source_position": 90,
+      "name_as_published": "Aleea III Drumul Apelor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-091",
+      "source_position": 91,
+      "name_as_published": "Str. Plaiul Vulcănești",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-092",
+      "source_position": 92,
+      "name_as_published": "Str. Aleea IV Drumul Apelor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-093",
+      "source_position": 93,
+      "name_as_published": "Str. Paulina Vorvoreanu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-094",
+      "source_position": 94,
+      "name_as_published": "Str. Bucura",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-095",
+      "source_position": 95,
+      "name_as_published": "Str. Arnota",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-096",
+      "source_position": 96,
+      "name_as_published": "Aleea Târgului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-097",
+      "source_position": 97,
+      "name_as_published": "Str. Măceșului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-098",
+      "source_position": 98,
+      "name_as_published": "Str. Emil Racoviță",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-099",
+      "source_position": 99,
+      "name_as_published": "Str. Odesa",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-100",
+      "source_position": 100,
+      "name_as_published": "Str. Prutului",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-101",
+      "source_position": 101,
+      "name_as_published": "Str. Școlii",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-102",
+      "source_position": 102,
+      "name_as_published": "Aleea Potelu, Aleea 1,2,3,4 Potelu",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-103",
+      "source_position": 103,
+      "name_as_published": "Str. Fântâna Popova",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-104",
+      "source_position": 104,
+      "name_as_published": "Str. Nouă",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-105",
+      "source_position": 105,
+      "name_as_published": "Str. Șerban Cantacuzino",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": true,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-106",
+      "source_position": 106,
+      "name_as_published": "Str. Aviatorilor",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    },
+    {
+      "id": "M1-B2020-107",
+      "source_position": 107,
+      "name_as_published": "Str. Detașamentul Păuliș",
+      "source_url": "https://primariacraiova.ro/ro/info/6148f516dbe19530697778.pdf#page=12",
+      "proposal_after_public_consultation": false,
+      "neighborhood": null,
+      "implementation_status": null,
+      "plan_group_membership_confirmed": false
+    }
+  ]
+}
