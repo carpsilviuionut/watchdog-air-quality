@@ -1,6 +1,6 @@
 # Calitatea aerului în Craiova – ghid de interpretare și propunere de prezentare
 
-Versiunea 0.1 · 20 decembrie 2026 · WatchDog Oltenia
+Versiunea 0.2 · 20 decembrie 2026 · WatchDog Oltenia
 
 Pagina vizată: https://watchdog-oltenia.ro/monitorizare/calitatea-aerului/
 
@@ -68,6 +68,22 @@ Colectarea programată rămâne la 09:00 și 21:00, ora României. Acestea sunt 
 Inventarul stațiilor rămâne în `stations.jsonl`, iar măsurătorile în fișiere JSONL săptămânale, organizate după anul și săptămâna ISO. Arhiva nu se limitează la săptămâna sau luna curentă. Versiunile distincte se păstrează; înregistrările identice nu se multiplică inutil. Pagina trebuie să permită consultarea întregului istoric disponibil, fără a prezenta ca măsurate perioadele pentru care nu avem date.
 
 Datele brute constituie baza hărții, graficelor și a rapoartelor HTML/Facebook. Articolele sunt produse derivate, nu înlocuitori ai arhivei.
+
+### 5.1. Comparația între intervalele de trafic
+
+Propunere inițială, ajustabilă după acumularea datelor și verificarea volumelor reale de trafic (ora locală):
+
+| Interval | Rol în analiză |
+| --- | --- |
+| 02:00–05:00 | Referință nocturnă, cu trafic probabil redus |
+| 07:00–09:00 | Vârf de dimineață, interval propus |
+| 15:00–18:00 | Vârf de după-amiază, indicat în planul local de mobilitate |
+
+Planul de mobilitate aprobat prin [HCL Craiova nr. 412/2017](https://hcl.usr.ro/craiova/2017/h412) documentează vârful de după-amiază pe baza unor recensăminte din 2014; intervalele sunt ipoteze de lucru, nu confirmarea traficului actual.
+
+Rulările de la 09:00 și 21:00 pot colecta retroactiv valorile orare din aceste ferestre atunci când sursa le oferă. Dacă o sursă furnizează exclusiv valori curente, se marchează lipsa istoricului și se evaluează separat necesitatea unor colectări suplimentare. Programul taskului nu se modifică prin această propunere.
+
+În graficul zilnic, ferestrele de analiză vor fi marcate distinct pe axa timpului (benzi discrete, legendă separată de hașurile pentru date lipsă). În graficul istoric, utilizatorul poate compara aceleași ferestre între zile, inclusiv separat pentru zile lucrătoare și weekend, folosind același poluant, aceeași stație și perioade de mediere comparabile. Se afișează acoperirea datelor pentru fiecare interval; lipsa valorilor nu se înlocuiește cu zero. Traficul redus nu garantează concentrații reduse: încălzirea, activitatea industrială, vântul și inversiunile termice pot influența rezultatul. Corelația temporală nu dovedește cauzalitatea.
 
 ## 6. Stadiul proiectului
 
