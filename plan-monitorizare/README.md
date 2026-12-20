@@ -27,3 +27,11 @@ Fezabilitatea se analizează după competență legală, resurse, buget, depende
 - `checks.jsonl`: verificări zilnice, surse consultate, noutăți sau erori; nu confunda lipsa accesului cu absența noutăților.
 
 Task separat de colectarea senzorilor; verificări zilnice, notificări la noutăți relevante, fără publicare automată pe site. Acest document nu confirmă că scrierea din task a fost testată.
+
+## Axa cronologică publică: 2018 – prezent
+
+T0 = 2018 (anul de referință al primului proiect urmărit, nu data demonstrată a redactării). Comisia este documentată în 2019, proiectul 2020–2024 în consultare în 2020, versiunea integrată în 2021. În 2023 figura în curs de avizare; la 05.11.2026 presa relata, pe baza răspunsului Primăriei, că planul din 2020 nu fusese aprobat. Nu este cunoscută o dată de respingere formală sau motivul blocajului. Noul plan are propria comisie în septembrie 2026 și anunț public în decembrie 2026. Cele două cicluri se suprapun temporal și nu se presupune o succesiune juridică fără acte.
+
+Afișarea publică folosește o singură axă temporală din `chronology.jsonl`, sortată după `event_date`, cu filtre: plan anterior, plan nou, achiziții, implementare, bugete și stadiu juridic. `event_date` poate avea precizie de an (YYYY) sau zi (YYYY-MM-DD); `date_precision` indică precizia când este prezent, iar intrările vechi cu dată completă au implicit precizie de zi. Pentru anii fără zi exactă se afișează numai anul, fără a inventa 1 ianuarie sau o ordine intra-anuală certă. Separă data evenimentului de publicare și verificare. Fiecare card public conține titlu, descriere, statut, surse și, unde există, legătura la măsură/achiziție.
+
+Registrul detaliat: [achizitii.md](achizitii.md), [achizitii.json](achizitii.json). Referințele `procurement_id` leagă evenimentele de contracte. O achiziție independentă poate fi marcată ca realizând integral sau parțial o măsură propusă doar pe baza dovezilor de livrare/recepție; atribuirea, recepția, plata și efectele măsurate rămân distincte. Nu însuma recepții, ajustări, inventar și valoarea inițială drept contracte suplimentare. Baseline-ul planului nou rămâne distinct și nu este sursa completă pentru axa istorică. La rulările ulterioare se păstrează toate ID-urile și sursele, fără a rescrie sau dubla evenimentele istorice. Interfața publică nu este încă implementată.
