@@ -1,0 +1,198 @@
+{
+  "as_of": "2026-12-20",
+  "authority": "Municipiul Craiova",
+  "authority_cui": "4417214",
+  "currency": "RON",
+  "scope": "Investiții corelate cu proiectul planului 2020–2024 și investiții complementare ulterioare, indiferent de aprobarea planului",
+  "plan_source": "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=",
+  "total_initial_ron_excl_vat": 368747238,
+  "total_is_not_final_paid": true,
+  "procurements": [
+    {
+      "id": "ACQ-001",
+      "year": 2019,
+      "object": "38 autobuze diesel Euro 6",
+      "supplier": "BMC",
+      "initial_value_ron_excl_vat": 32127890,
+      "contract_date": null,
+      "contract_number": null,
+      "plan_relation": "M4 — corespondență directă cu obiectul; contract anterior planului",
+      "funding": "Credit BERD",
+      "status": "Livrări documentate din 2019; recepția finală de verificat",
+      "sources": [
+        {
+          "url": "https://primariacraiova.ro/pozearticole/userfiles/files/Binder1%282088%29.pdf#page=14",
+          "type": "document municipal, referință anterioară"
+        },
+        {
+          "url": "https://cvlpress.ro/19.12.2019/25-de-autobuze-noi-pe-traseele-din-craiova-pana-la-sfarsitul-anului/",
+          "type": "presă, valoare și finanțare"
+        }
+      ],
+      "final_paid_ron": null,
+      "measured_pollution_reduction": null,
+      "seap_award_id": null
+    },
+    {
+      "id": "ACQ-002",
+      "year": 2020,
+      "object": "16 autobuze electrice Solaris și 20 stații (16 lente, 4 rapide)",
+      "supplier": "Solaris Bus & Coach",
+      "initial_value_ron_excl_vat": 57536000,
+      "contract_date": "2020-04-28",
+      "contract_number": "63392",
+      "plan_relation": "M5 — corespondență directă",
+      "funding": "POR 2014–2020, MOTRIC-A, SMIS 129337",
+      "status": "Livrarea autobuzelor raportată finalizată în 2021; recepții ale stațiilor documentate în 2023; plăți finale de verificat",
+      "sources": [
+        {
+          "url": "https://primariacraiova.ro/uploads/articole/attachments/66c8645d5f9aa076690750.pdf#page=185",
+          "type": "document municipal, contract"
+        },
+        {
+          "url": "https://ro.openprocurements.com/tender/2020-furnizarea-autobuzelor-si-statiilor-de-incarcare-in-cadrul-proiectului-proiect-integrat-de-mode/",
+          "type": "date achiziții"
+        },
+        {
+          "url": "https://www.economica.net/solaris-a-finalizat-livrarea-de-vehicule-electrice-pentru-transport-public-la-craiova-si-medias_528129.html",
+          "type": "presă, livrare"
+        }
+      ],
+      "final_paid_ron": null,
+      "measured_pollution_reduction": null,
+      "seap_award_id": null
+    },
+    {
+      "id": "ACQ-003",
+      "year": 2021,
+      "object": "17 tramvaie",
+      "supplier": "PESA",
+      "initial_value_ron_excl_vat": 156400000,
+      "contract_date": null,
+      "contract_number": null,
+      "plan_relation": "M2 — componenta achiziție tramvaie; nu demonstrează realizarea celorlalte componente",
+      "funding": "Fonduri europene; schema exactă și contribuția locală de verificat",
+      "status": "Bunuri înscrise în documentația HCL 118/2024; plăți finale neconfirmate",
+      "adjustment_budget_ron_excl_vat": 35972000,
+      "inventory_value_ron_excl_vat": 184088880.65,
+      "inventory_value_ron_incl_vat": 219065767.97,
+      "inventory_value_source": "HCL 118/2024; nu echivalează automat cu plățile",
+      "sources": [
+        {
+          "url": "https://www.primariacraiova.ro/uploads/articole/attachments/651fd01a203d1867046833.pdf#page=3",
+          "type": "document municipal"
+        },
+        {
+          "url": "https://hcl.usr.ro/craiova/2023/h511",
+          "type": "HCL 511/2023, buget ajustări"
+        },
+        {
+          "url": "https://hcl.usr.ro/craiova/2024/h118",
+          "type": "HCL 118/2024, valori de inventar"
+        }
+      ],
+      "final_paid_ron": null,
+      "measured_pollution_reduction": null,
+      "seap_award_id": null
+    },
+    {
+      "id": "ACQ-004",
+      "year": 2021,
+      "object": "30 autobuze electrice și 37 stații (30 lente, 7 rapide)",
+      "supplier": "BMC Truck & Bus",
+      "initial_value_ron_excl_vat": 61590000,
+      "contract_date": "2021-09-03",
+      "contract_number": "156133",
+      "plan_relation": "Investiție complementară M5; nu se confundă cu cele 16 Solaris",
+      "funding": "POR 2014–2020, SMIS 129426",
+      "status": "Recepții și inventariere documentate în 2023; ajustări și plăți finale de reconciliat",
+      "sources": [
+        {
+          "url": "https://licitor.ro/licitatie/17815236",
+          "type": "date achiziții"
+        },
+        {
+          "url": "https://ro.openprocurements.com/tender/2020-furnizarea-autobuzelor-si-statiilor-de-incarcare-proiect-innoirea-parcului-de-vehicule-de-trans/",
+          "type": "date achiziții, finanțare"
+        },
+        {
+          "url": "https://www.primariacraiova.ro/uploads/articole/attachments/65d87e595bc8c096273542.pdf#page=75",
+          "type": "document municipal, număr și dată contract"
+        },
+        {
+          "url": "https://hcl.usr.ro/craiova/2024/h118",
+          "type": "HCL, inventar și ajustări"
+        }
+      ],
+      "final_paid_ron": null,
+      "measured_pollution_reduction": null,
+      "seap_award_id": null
+    },
+    {
+      "id": "ACQ-005",
+      "year": 2024,
+      "object": "22 autobuze electrice și 30 stații (22 lente, 8 rapide)",
+      "supplier": "Karsan Otomotiv Sanayi ve Ticaret A.S.",
+      "initial_value_ron_excl_vat": 57750000,
+      "estimated_value_ron_excl_vat": 57936169,
+      "contract_date": null,
+      "contract_number": null,
+      "plan_relation": "Investiție ulterioară complementară M5",
+      "funding": "PNRR, de reconciliat cu contractul de finanțare",
+      "status": "Atribuire identificată; punerea în circulație raportată anterior pentru 2025, documentele de recepție și plățile rămân de verificat",
+      "sources": [
+        {
+          "url": "https://licitatii.app/licitatii/achizitie-22-autobuze-electrice-noi-de-calatori-operabile-in-conditii-de-ses-22-statii-de-incarcare-lenta-si-8-statii-de-incarcare-rapida/0b745fd2-883a-4493-8481-1ce4ef52d677/",
+          "type": "date achiziții, estimare și atribuire"
+        },
+        {
+          "url": "https://www.gds.ro/Local/2022-04-29/craiova-vrea-22-de-autobuze-electrice-cu-bani-din-pnrr/",
+          "type": "presă, finanțare propusă"
+        }
+      ],
+      "final_paid_ron": null,
+      "measured_pollution_reduction": null,
+      "seap_award_id": null
+    },
+    {
+      "id": "ACQ-006",
+      "year": 2025,
+      "object": "45 stații de reîncărcare pentru autoturisme electrice, cu montaj",
+      "supplier": "Next Generation Technologies SRL",
+      "initial_value_ron_excl_vat": 3343348,
+      "contract_date": null,
+      "contract_number": null,
+      "plan_relation": "Investiție complementară M6; nu confirmă identitatea cu cele 9 stații inițiale",
+      "funding": "PNRR, proiect C10-I4-117; contract de finanțare de verificat",
+      "status": "Atribuire identificată; montaj, punere în funcțiune și plăți de verificat",
+      "sources": [
+        {
+          "url": "https://licitatii.app/licitatii/achizitie-cu-montaj-45-statii-de-reincarcare-vehicule-electrice-in-municipiul-craiova-in-cadrul-proiectului-nr-c10-i4-117-intitulat-document-de-panificare-urbana-in-format-digital-pentru-municipiul-craiova-pug-craiova/f896b252-adbd-473b-b09c-d642ef8e427e/",
+          "type": "date achiziții"
+        }
+      ],
+      "final_paid_ron": null,
+      "measured_pollution_reduction": null,
+      "seap_award_id": null
+    }
+  ],
+  "open_questions": [
+    "Identificatorii SEAP și fișele individuale Transparenta.eu",
+    "Contractele și actele adiționale complete",
+    "Recepțiile, plățile finale și finanțarea efectivă",
+    "Contractele celor 9 stații prevăzute în M6",
+    "Efectul măsurat asupra poluării; nu se deduce din achiziții"
+  ],
+  "discovery_portals": [
+    "https://transparenta.eu/procurement",
+    "https://e-licitatie.ro/"
+  ],
+  "uncontracted_watchlist": [
+    {
+      "object": "20 autobuze electrice și 23 stații",
+      "year": 2026,
+      "status": "Ultima relatare identificată: evaluare prelungită până la 30 noiembrie 2026; stadiul ulterior neconfirmat",
+      "source": "https://craiova.ro/stiri/evaluarea-ofertelor-pentru-20-de-autobuze-electrice-din-craiova-prelungita"
+    }
+  ]
+}
