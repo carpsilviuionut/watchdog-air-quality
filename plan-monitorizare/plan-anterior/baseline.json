@@ -1,0 +1,113 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-20",
+  "plan_id": "craiova-pca-2020",
+  "title": "Planul de calitate a aerului 2020–2024 / versiunea integrată din 2021 – Craiova",
+  "authority": "Primăria Municipiului Craiova",
+  "territory": "Municipiul Craiova",
+  "reference_year": 2018,
+  "reference_year_is_not_drafting_date": true,
+  "proposed_period": {
+    "start_year": 2020,
+    "end_year": 2024
+  },
+  "pollutants": [
+    "PM10",
+    "NO2",
+    "NOx"
+  ],
+  "commission": {
+    "act": "Dispoziția primarului nr. 5064/2019",
+    "date": null,
+    "year": 2019,
+    "full_text_verified": false
+  },
+  "consultation": {
+    "start": "2020-04-03",
+    "deadline": "2020-05-06"
+  },
+  "approval_status": "neaprobat_conform_raspunsului_relatat_de_presa",
+  "approval_date": null,
+  "formal_rejection_confirmed": false,
+  "formal_rejection_date": null,
+  "formal_rejection_reason": null,
+  "approval_status_source_event_id": "pica-history-2026-nonapproval",
+  "reference_data": {
+    "station": "DJ-3",
+    "pm10_daily_exceedances": 46,
+    "pm10_allowed_exceedances": 35,
+    "year": 2018
+  },
+  "measures_status": "Inventar parțial extras din cronologia existentă; nu reprezintă lista integrală a planului.",
+  "measures": [
+    {
+      "id": "M2",
+      "description": "17 tramvaie și infrastructură",
+      "related_procurement_ids": [
+        "ACQ-003"
+      ],
+      "qualification": "Achiziția tramvaielor nu dovedește realizarea întregii măsuri."
+    },
+    {
+      "id": "M4",
+      "description": "38 autobuze diesel Euro 6",
+      "related_procurement_ids": [
+        "ACQ-001"
+      ],
+      "qualification": "Contract anterior planului."
+    },
+    {
+      "id": "M5",
+      "description": "16 autobuze electrice și 20 de stații de încărcare",
+      "related_procurement_ids": [
+        "ACQ-002",
+        "ACQ-004",
+        "ACQ-005"
+      ],
+      "qualification": "ACQ-002 corespunde direct; ACQ-004 și ACQ-005 sunt complementare."
+    },
+    {
+      "id": "M6",
+      "description": "9 stații pentru autoturisme electrice",
+      "related_procurement_ids": [
+        "ACQ-006"
+      ],
+      "qualification": "Cele 45 de stații din ACQ-006 sunt complementare; identitatea cu cele 9 stații nu este confirmată."
+    }
+  ],
+  "other_proposed_domains": [
+    "transport",
+    "salubrizare",
+    "străzi",
+    "încălzire",
+    "spații verzi"
+  ],
+  "chronology_path": "../chronology.jsonl",
+  "initial_event_ids": [
+    "pica-history-2018-t0",
+    "pica-history-2019-commission",
+    "pica-history-2020-consultation",
+    "pica-history-2021-integrated",
+    "pica-history-2023-review",
+    "pica-history-2024-period-end",
+    "pica-history-2026-nonapproval"
+  ],
+  "procurement_register_path": "../achizitii.json",
+  "related_procurement_ids": [
+    "ACQ-001",
+    "ACQ-002",
+    "ACQ-003",
+    "ACQ-004",
+    "ACQ-005",
+    "ACQ-006"
+  ],
+  "sources": [
+    "https://www.primariacraiova.ro/ro/info/614387589838d090293785.pdf#page=2",
+    "https://www.gds.ro/Local/2021-11-09/cum-vrea-primaria-craiova-sa-curete-aerul-din-oras/",
+    "https://eprim.ro/portal/Craiova/stiri.nsf/0/E1E6377DC53DCF48C2258782002E9B28/%24FILE/Plan%20integrat%20de%20calitate%20a%20aerului%20in%20municipiul%20Craiova.pdf?Open=",
+    "https://primariacraiova.ro/ro/a/501/aprilie-2020---plan-de-calitate-a-",
+    "https://lexapp.ro/legislatie/program-national-control-poluarii-atmosferice-2023/",
+    "https://context.ro/aer-toxic-rapoarte-curate-zeci-de-mii-de-mii-de-morti-din-cauza-poluarii-aerului-iar-autoritatile-fac-tot-posibilul-sa-dam-bine-pe-hartie/"
+  ],
+  "limitations": "Sinteză civică a datelor deja documentate, nu textul oficial integral. Nu există o dată confirmată a respingerii formale. Achizițiile independente sau complementare nu dovedesc aprobarea planului, plata finală sau efectul măsurat."
+}

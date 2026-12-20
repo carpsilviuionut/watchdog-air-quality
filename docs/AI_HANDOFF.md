@@ -16,13 +16,13 @@ Ambele folosesc acest repository, branch main, fără a amesteca fișierele. Dat
 - [Conținut public](CONTINUT-PUBLIC.md): texte de bază pentru paginile WatchDog Oltenia.
 - [Ghid de monitorizare](GHID-MONITORIZARE.md): interpretare și metodologie.
 - [Responsabilitățile autorităților](RESPONSABILITATI-AUTORITATI.md) și [Identificarea surselor](IDENTIFICAREA-SURSELOR-POLUARII.md).
-- [Metodologia PICA](../plan-monitorizare/README.md), [situația inițială JSON](../plan-monitorizare/baseline.json), [cronologia JSONL](../plan-monitorizare/chronology.jsonl).
+- [Metodologia PICA](../plan-monitorizare/README.md), [planul anterior](../plan-monitorizare/plan-anterior/README.md), [planul nou](../plan-monitorizare/plan-nou-2026/README.md), [cronologia JSONL](../plan-monitorizare/chronology.jsonl).
 - Inventarul: ../stations.jsonl; istoricul vechi: ../measurements.jsonl; arhiva săptămânală propusă: measurements/YYYY/week-WW.jsonl.
 
 ## Decizii de păstrat
 Orele de colectare nu sunt orele măsurătorilor. Ferestre comparative propuse: 02–05, 07–09, 15–18, în ora României. Nu sunt confirmări ale volumelor de trafic. Datele oficiale: preliminare, validare primară confirmată, certificare confirmată; statut necunoscut și invalidări distincte. Senzorii independenți nu primesc validare oficială RNMCA. Păstrăm versiunile și sursele; nu inventăm date.
 
-PICA: studiul identifică surse și scenarii, planul stabilește măsuri. Alocările bugetare, atribuirea, plata și recepția sunt noțiuni diferite. Începem cronologia cu documente din 2023, inclusiv contextul anterior a cărui legătură contractuală nu este demonstrată. Urmărim Primăria, Consiliul Local, DJM/ANMAP, Garda de Mediu, SEAP și Transparenta.eu, plus presa ca sursă secundară. Arhivăm descoperirile retroactive cu data reală a evenimentului și sursa.
+PICA: studiul identifică surse și scenarii, planul stabilește măsuri. Alocările bugetare, atribuirea, plata și recepția sunt noțiuni diferite. Cronologia comună începe în 2018, anul de referință al planului anterior; legătura contractuală a unor investiții cu planurile rămâne neconfirmată. Baseline-urile sunt separate; calea veche plan-monitorizare/baseline.json rămâne compatibilă cu taskurile existente. Achizițiile și cronologia sunt comune. Urmărim Primăria, Consiliul Local, DJM/ANMAP, Garda de Mediu, SEAP și Transparenta.eu, plus presa ca sursă secundară. Arhivăm descoperirile retroactive cu data reală a evenimentului și sursa.
 
 ## Următorii pași
 - Verifică execuția reală și scrierea GitHub din ambele taskuri; programul configurat nu demonstrează că rularea a reușit.

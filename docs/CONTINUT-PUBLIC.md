@@ -33,7 +33,7 @@ Situația inițială documentată include referințe bugetare din 2023, 2024, 20
 
 Cronologia va indica documentul și data fiecărui eveniment, ce s-a propus, ce a fost aprobat și ce a fost efectiv realizat. Vom urmări consultările publice, responsabilii, termenele, finanțarea și rezultatele, precum și informațiile care rămân neconfirmate.
 
-Surse pentru afișarea dinamică: [situația inițială](../plan-monitorizare/baseline.json) și [cronologia](../plan-monitorizare/chronology.jsonl). Sursele documentare din aceste fișiere trebuie afișate lângă afirmațiile respective. Nu prezenta o ipoteză ca rezultat al unui studiu și nu interpreta lipsa documentelor ca dovadă că nu s-a făcut nimic.
+Surse pentru afișarea dinamică: [planul anterior](../plan-monitorizare/plan-anterior/baseline.json), [planul nou](../plan-monitorizare/plan-nou-2026/baseline.json), [registrul achizițiilor](../plan-monitorizare/achizitii.json) și [cronologia](../plan-monitorizare/chronology.jsonl). Sursele documentare din aceste fișiere trebuie afișate lângă afirmațiile respective. Nu prezenta o ipoteză ca rezultat al unui studiu și nu interpreta lipsa documentelor ca dovadă că nu s-a făcut nimic.
 
 ## Principiul comun
 Scopul este accesul public la date și responsabilizarea prin informații verificabile. Măsurătorile singure nu reduc poluarea; ele permit urmărirea situației și evaluarea prudentă a efectelor măsurilor. Publicăm faptele, sursele și limitele cunoașterii noastre.

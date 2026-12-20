@@ -11,7 +11,10 @@ Taskul senzorilor (09:00, 21:00) colectează valorile curente și istoricul orar
 | stations.jsonl | Inventar, station_id stabil, tip, rețea, operator, poziție publică verificată, poluanți, sursă, stare |
 | measurements/YYYY/week-WW.jsonl | Măsurători și revizuiri, săptămână ISO după data locală a măsurării |
 | measurements.jsonl | Istoric legacy, citire/deduplicare |
-| plan-monitorizare/baseline.json | Situația inițială consolidată, neschimbată în rulările de rutină |
+| plan-monitorizare/plan-anterior/baseline.json | Situația de referință a planului anterior, inventar parțial de măsuri |
+| plan-monitorizare/plan-nou-2026/baseline.json | Situația inițială a planului nou, neschimbată în rulările de rutină |
+| plan-monitorizare/baseline.json | Copie de compatibilitate a baseline-ului nou; nu se importă ca plan separat |
+| plan-monitorizare/achizitii.json | Registru comun al achizițiilor |
 | plan-monitorizare/chronology.jsonl | Evenimente datate și documentate, inclusiv retroactive |
 | plan-monitorizare/measures.jsonl | Registru al măsurilor și revizuirilor; de populat când sunt identificate |
 | plan-monitorizare/checks.jsonl | Verificări, surse, noutăți, erori; de populat prin task |
@@ -24,7 +27,7 @@ Grafic distinct per poluant, unitate și mediere comparabile. Mai multe stații 
 Intervale: 7 zile implicit, 24 ore, 30/90 zile, un an și interval personalizat, navigare și zoom. Ferestre de analiză: 02:00–05:00, 07:00–09:00, 15:00–18:00; preluare retrospectivă când sursa permite. Afișează acoperirea datelor; două instantanee nu echivalează cu medie zilnică. Nu compara concentrații cu AQI, nici praguri cu medieri incompatibile. Compară weekend și zile lucrătoare, ținând cont de meteorologie și alte surse de emisii. Hartă cu poziții publice confirmate și filtre pe stație, rețea, zonă, poluant.
 
 ## Pagina PICA
-Propunere: /monitorizare/calitatea-aerului/plan-integrat/. Citește baseline și cronologia, unește pe event_id fără dublare și sortează după event_date. Data publicării și data descoperirii sunt distincte. Afișează separat studiul, planul, achiziția, bugetele și măsurile. Câmpurile necunoscute apar ca neconfirmate. Registrul măsurilor: ID stabil, descriere, responsabil, termen, buget, finanțare, indicator, țintă, stadiu și sursă. Nu echivala alocarea cu plata, finalizarea sau recepția. Urmărește surse oficiale, SEAP, Transparenta.eu și surse externe cu proveniență explicită.
+Propunere: /monitorizare/calitatea-aerului/plan-integrat/. Citește baseline-urile separate și cronologia comună, unește pe event_id fără dublare; afișează fire paralele pentru planuri și investiții independente/complementare și sortează după event_date. Data publicării și data descoperirii sunt distincte. Afișează separat studiul, planul, achiziția, bugetele și măsurile. Câmpurile necunoscute apar ca neconfirmate. Registrul măsurilor: ID stabil, descriere, responsabil, termen, buget, finanțare, indicator, țintă, stadiu și sursă. Nu echivala alocarea cu plata, finalizarea sau recepția. Urmărește surse oficiale, SEAP, Transparenta.eu și surse externe cu proveniență explicită.
 
 ## Implementare și verificare
 Importul MySQL, dacă este ales, trebuie să fie idempotent și să păstreze istoricul. Recomandare: serviciu de import pe infrastructura existentă, fără MCP suplimentar; arhitectura finală și schema DB nu sunt încă decise. Validează JSON/JSONL, referințele la stații, fusul orar, revizuirile, deduplicarea, conflictele Git, lipsa surselor și separarea taskurilor. Nu modifica fișiere pe baza unei citiri incomplete. Afișarea publică se face numai după implementare și verificare. Date publice exclusiv, fără secrete sau locații private nepublice.

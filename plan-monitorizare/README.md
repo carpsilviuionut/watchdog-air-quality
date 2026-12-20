@@ -2,6 +2,14 @@
 
 Versiunea 0.1 · 20.12.2026 · WatchDog Oltenia
 
+## Organizarea pe planuri
+
+- [Planul anterior, 2020–2024 / 2021](plan-anterior/README.md) – [baseline JSON](plan-anterior/baseline.json).
+- [Planul nou, 2026](plan-nou-2026/README.md) – [baseline JSON](plan-nou-2026/baseline.json).
+- `chronology.jsonl`, `achizitii.json` și `achizitii.md` rămân comune; ID-urile și sursele nu se modifică. Pentru afișare, folosește aceeași axă de timp cu fire paralele pentru etapele planurilor și investițiile independente/complementare. Nu interpreta o achiziție ca efect al unui plan neaprobat.
+- `baseline.json` de la rădăcina acestui folder este copia istorică de compatibilitate a situației inițiale a planului nou. Nu o trata drept al treilea plan și nu dubla evenimentele. Jurnalele comune `measures.jsonl` și `checks.jsonl` păstrează căile convenite.
+- Documentele oficiale sunt referențiate prin linkuri; copiile PDF și proiectul integral nou nu sunt arhivate aici.
+
 ## Situația de referință
 
 - 24.09.2026: constituirea comisiei tehnice prin Dispoziția primarului nr. 2881, conform anunțului oficial.
@@ -32,6 +40,6 @@ Task separat de colectarea senzorilor; verificări zilnice, notificări la nout�
 
 T0 = 2018 (anul de referință al primului proiect urmărit, nu data demonstrată a redactării). Comisia este documentată în 2019, proiectul 2020–2024 în consultare în 2020, versiunea integrată în 2021. În 2023 figura în curs de avizare; la 05.11.2026 presa relata, pe baza răspunsului Primăriei, că planul din 2020 nu fusese aprobat. Nu este cunoscută o dată de respingere formală sau motivul blocajului. Noul plan are propria comisie în septembrie 2026 și anunț public în decembrie 2026. Cele două cicluri se suprapun temporal și nu se presupune o succesiune juridică fără acte.
 
-Afișarea publică folosește o singură axă temporală din `chronology.jsonl`, sortată după `event_date`, cu filtre: plan anterior, plan nou, achiziții, implementare, bugete și stadiu juridic. `event_date` poate avea precizie de an (YYYY) sau zi (YYYY-MM-DD); `date_precision` indică precizia când este prezent, iar intrările vechi cu dată completă au implicit precizie de zi. Pentru anii fără zi exactă se afișează numai anul, fără a inventa 1 ianuarie sau o ordine intra-anuală certă. Separă data evenimentului de publicare și verificare. Fiecare card public conține titlu, descriere, statut, surse și, unde există, legătura la măsură/achiziție.
+Afișarea publică folosește o axă temporală comună cu fire paralele din `chronology.jsonl`, sortată după `event_date`, cu filtre: plan anterior, plan nou, achiziții, implementare, bugete și stadiu juridic. `event_date` poate avea precizie de an (YYYY) sau zi (YYYY-MM-DD); `date_precision` indică precizia când este prezent, iar intrările vechi cu dată completă au implicit precizie de zi. Pentru anii fără zi exactă se afișează numai anul, fără a inventa 1 ianuarie sau o ordine intra-anuală certă. Separă data evenimentului de publicare și verificare. Fiecare card public conține titlu, descriere, statut, surse și, unde există, legătura la măsură/achiziție.
 
 Registrul detaliat: [achizitii.md](achizitii.md), [achizitii.json](achizitii.json). Referințele `procurement_id` leagă evenimentele de contracte. O achiziție independentă poate fi marcată ca realizând integral sau parțial o măsură propusă doar pe baza dovezilor de livrare/recepție; atribuirea, recepția, plata și efectele măsurate rămân distincte. Nu însuma recepții, ajustări, inventar și valoarea inițială drept contracte suplimentare. Baseline-ul planului nou rămâne distinct și nu este sursa completă pentru axa istorică. La rulările ulterioare se păstrează toate ID-urile și sursele, fără a rescrie sau dubla evenimentele istorice. Interfața publică nu este încă implementată.
