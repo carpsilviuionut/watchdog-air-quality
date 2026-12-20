@@ -25,7 +25,21 @@
     "contractor": null,
     "vat_basis": null,
     "delivery_deadline": null,
-    "reception_confirmed": null
+    "reception_confirmed": null,
+    "amount_421000_qualification": "Valoare anterioară comunicată în ședința din 29.10.2026, nu valoare contractuală verificată.",
+    "reported_reduction_lei": 246000,
+    "procurement_subject_budget_description": "Studiu privind calitatea aerului și planul integrat de calitate a aerului",
+    "procurement_subject_contract_verified": false,
+    "contract_url": null,
+    "sicap_id": null,
+    "specifications_url": null,
+    "expected_analysis": [
+      "Inventar de emisii și identificarea surselor",
+      "Contribuția surselor și dispersia poluanților",
+      "Influența meteorologiei",
+      "Scenarii de reducere a poluării"
+    ],
+    "expected_analysis_qualification": "Obiective de analiză potrivit metodologiei generale discutate; livrabilele contractuale exacte nu sunt încă verificate."
   },
   "draft_url": null,
   "consultation_start": null,
@@ -37,13 +51,205 @@
   "sources": [
     "https://primariacraiova.ro/ro/a/4091/prim%C4%83ria-municipiului-craiova-aduce-la-cuno%C8%99tin%C8%9Ba-opiniei-publice-c%C4%83-a-fost-ini%C8%9Biat%C4%83-elaborarea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova",
     "https://www.primariacraiova.ro/ro/info/6b07fd1bb7960149448179.pdf#page=22",
-    "https://djmdj.anmap.gov.ro/anunt-privind-initierea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova-pentru-indicatorii-dioxid-azot-oxizi-de-azot-no2-nox-si-particule-in-suspensie-pm10-de-catre-primaria-mun/"
+    "https://djmdj.anmap.gov.ro/anunt-privind-initierea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova-pentru-indicatorii-dioxid-azot-oxizi-de-azot-no2-nox-si-particule-in-suspensie-pm10-de-catre-primaria-mun/",
+    "https://hcl.usr.ro/craiova/2023/h69",
+    "https://hcl.usr.ro/craiova/2024/h552",
+    "https://hcl.usr.ro/craiova/2025/h190",
+    "https://hcl.usr.ro/craiova/2026/h493"
   ],
   "initial_event_ids": [
+    "pica-context-2023-hcl69",
+    "pica-context-2024-hcl552",
+    "pica-context-2025-hcl190",
     "pica-2026-09-24-commission",
+    "pica-2026-hcl493",
     "pica-2026-10-29-study-cost",
     "pica-2026-12-07-notice",
     "pica-2026-12-11-pollutants"
   ],
-  "chronology_path": "chronology.jsonl"
+  "chronology_path": "chronology.jsonl",
+  "baseline_revision": 2,
+  "initial_chronology": [
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "published_date": null,
+      "type": "budget_decision",
+      "institution": "Consiliul Local Craiova",
+      "status": "documented_budget_line",
+      "event_id": "pica-context-2023-hcl69",
+      "event_date": "2023-02-23",
+      "title": "Studiu privind calitatea aerului în programul de investiții",
+      "summary": "HCL 69/2023 include 229 mii lei pentru studiul calității aerului. Context anterior; legătura contractuală cu planul anunțat în 2026 nu este confirmată.",
+      "budget_line_lei": 229000,
+      "source_url": "https://hcl.usr.ro/craiova/2023/h69"
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "published_date": null,
+      "type": "budget_decision",
+      "institution": "Consiliul Local Craiova",
+      "status": "documented_budget_line",
+      "event_id": "pica-context-2024-hcl552",
+      "event_date": "2024-12-05",
+      "title": "Studiul și planul integrat figurează în bugetul rectificat",
+      "summary": "HCL 552/2024, anexa 2, include obiectivul studiului și planului integrat cu 1 mie lei. Credit bugetar, nu valoare de contract; continuitatea exactă cu achiziția din 2026 nu este confirmată.",
+      "budget_line_lei": 1000,
+      "source_url": "https://hcl.usr.ro/craiova/2024/h552"
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "published_date": null,
+      "type": "budget_decision",
+      "institution": "Consiliul Local Craiova",
+      "status": "documented_budget_line",
+      "event_id": "pica-context-2025-hcl190",
+      "event_date": "2025-05-29",
+      "title": "Alocare pentru studiu și plan integrat",
+      "summary": "HCL 190/2025 include obiectivul în programul de investiții cu 440 mii lei. Alocarea nu dovedește efectuarea cheltuielii.",
+      "budget_line_lei": 440000,
+      "source_url": "https://hcl.usr.ro/craiova/2025/h190"
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "event_id": "pica-2026-09-24-commission",
+      "event_date": "2026-09-24",
+      "published_date": "2026-12-07",
+      "type": "commission",
+      "title": "Constituirea comisiei tehnice",
+      "summary": "Dispoziția primarului nr. 2881/24.09.2026, menționată ulterior în anunțurile oficiale. Textul dispoziției nu a fost consultat.",
+      "institution": "Primăria Municipiului Craiova",
+      "source_url": "https://primariacraiova.ro/ro/a/4091/prim%C4%83ria-municipiului-craiova-aduce-la-cuno%C8%99tin%C8%9Ba-opiniei-publice-c%C4%83-a-fost-ini%C8%9Biat%C4%83-elaborarea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova",
+      "status": "confirmed_by_official_notice"
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "published_date": null,
+      "type": "budget_decision",
+      "institution": "Consiliul Local Craiova",
+      "status": "documented_budget_line",
+      "event_id": "pica-2026-hcl493",
+      "event_date": "2026-10-09",
+      "title": "Rectificarea bugetului pentru studiu și plan",
+      "summary": "HCL 493/2026 include 470 mii lei pentru obiectiv. Această valoare bugetară nu este echivalentă cu suma de 421 mii lei menționată în discuția din 29 octombrie; reconcilierea necesită documentele achiziției.",
+      "budget_line_lei": 470000,
+      "source_url": "https://hcl.usr.ro/craiova/2026/h493"
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "event_id": "pica-2026-10-29-study-cost",
+      "event_date": "2026-10-29",
+      "published_date": null,
+      "type": "procurement_statement",
+      "title": "Costul studiului discutat în Consiliul Local",
+      "summary": "În procesul-verbal al ședinței, p. 22, directorul afirmă că procedura de achiziție a redus suma de la 421.000 la 175.000 lei, cu 246.000 lei redistribuiți. Nu constituie dovada plății ori a recepției studiului; TVA și contractul rămân de verificat.",
+      "institution": "Consiliul Local Craiova / Primăria",
+      "source_url": "https://www.primariacraiova.ro/ro/info/6b07fd1bb7960149448179.pdf#page=22",
+      "status": "official_statement",
+      "estimated_amount_lei": 421000,
+      "reported_procurement_amount_lei": 175000
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "event_id": "pica-2026-12-07-notice",
+      "event_date": "2026-12-07",
+      "published_date": "2026-12-07",
+      "type": "public_notice",
+      "title": "Anunțul inițierii elaborării planului",
+      "summary": "Primăria comunică începerea elaborării de către comisia tehnică, în temeiul art. 13 alin. (1) din HG 257/2015. Anunțul nu stabilește data exactă de începere a elaborării, un termen de consultare sau de implementare.",
+      "institution": "Primăria Municipiului Craiova",
+      "source_url": "https://primariacraiova.ro/ro/a/4091/prim%C4%83ria-municipiului-craiova-aduce-la-cuno%C8%99tin%C8%9Ba-opiniei-publice-c%C4%83-a-fost-ini%C8%9Biat%C4%83-elaborarea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova",
+      "status": "official_notice"
+    },
+    {
+      "schema_version": 1,
+      "checked_at": "2026-12-20",
+      "event_id": "pica-2026-12-11-pollutants",
+      "event_date": "2026-12-11",
+      "published_date": "2026-12-11",
+      "type": "scope_notice",
+      "title": "Direcția Județeană de Mediu Dolj precizează indicatorii",
+      "summary": "Anunțul DJM Dolj confirmă că planul vizează NO2, NOx și PM10; este confirmarea aceleiași inițieri, nu o etapă de aprobare.",
+      "institution": "ANMAP – DJM Dolj",
+      "source_url": "https://djmdj.anmap.gov.ro/anunt-privind-initierea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova-pentru-indicatorii-dioxid-azot-oxizi-de-azot-no2-nox-si-particule-in-suspensie-pm10-de-catre-primaria-mun/",
+      "status": "official_notice",
+      "pollutants": [
+        "NO2",
+        "NOx",
+        "PM10"
+      ]
+    }
+  ],
+  "plan": {
+    "stage": "in_elaborare_anuntata",
+    "role": "Document de acțiune care transpune diagnosticul și scenariile în măsuri, responsabili, termene, resurse și indicatori.",
+    "draft_url": null,
+    "consultation_start": null,
+    "consultation_deadline": null,
+    "approval_date": null,
+    "implementation_start": null,
+    "measures_budget_lei": null,
+    "measures": [],
+    "measures_status": "Neidentificate în sursele consultate; lista goală nu înseamnă că nu există."
+  },
+  "budget_history": [
+    {
+      "event_id": "pica-context-2023-hcl69",
+      "date": "2023-02-23",
+      "amount_lei": 229000,
+      "source_url": "https://hcl.usr.ro/craiova/2023/h69",
+      "qualification": "HCL 69/2023 include 229 mii lei pentru studiul calității aerului. Context anterior; legătura contractuală cu planul anunțat în 2026 nu este confirmată."
+    },
+    {
+      "event_id": "pica-context-2024-hcl552",
+      "date": "2024-12-05",
+      "amount_lei": 1000,
+      "source_url": "https://hcl.usr.ro/craiova/2024/h552",
+      "qualification": "HCL 552/2024, anexa 2, include obiectivul studiului și planului integrat cu 1 mie lei. Credit bugetar, nu valoare de contract; continuitatea exactă cu achiziția din 2026 nu este confirmată."
+    },
+    {
+      "event_id": "pica-context-2025-hcl190",
+      "date": "2025-05-29",
+      "amount_lei": 440000,
+      "source_url": "https://hcl.usr.ro/craiova/2025/h190",
+      "qualification": "HCL 190/2025 include obiectivul în programul de investiții cu 440 mii lei. Alocarea nu dovedește efectuarea cheltuielii."
+    },
+    {
+      "event_id": "pica-2026-hcl493",
+      "date": "2026-10-09",
+      "amount_lei": 470000,
+      "source_url": "https://hcl.usr.ro/craiova/2026/h493",
+      "qualification": "HCL 493/2026 include 470 mii lei pentru obiectiv. Această valoare bugetară nu este echivalentă cu suma de 421 mii lei menționată în discuția din 29 octombrie; reconcilierea necesită documentele achiziției."
+    }
+  ],
+  "monitoring": {
+    "page_title": "Monitorizarea Planului integrat de calitate a aerului – Craiova",
+    "proposed_page_path": "/monitorizare/calitatea-aerului/plan-integrat/",
+    "page_published": false,
+    "baseline_frozen_after_initial_setup": true,
+    "chronology_file": "chronology.jsonl",
+    "measures_file": "measures.jsonl",
+    "checks_file": "checks.jsonl",
+    "procurement_sources": [
+      "https://transparenta.eu/",
+      "https://www.e-licitatie.ro/"
+    ],
+    "display_sections": [
+      "Stadiul actual și poluanții vizați",
+      "Studiul și achiziția",
+      "Bugete și contracte",
+      "Cronologia documentată",
+      "Planul și măsurile",
+      "Consultări și termene",
+      "Implementare și rezultate",
+      "Surse și informații neconfirmate"
+    ],
+    "rules": "Afișează cronologia sortată după data evenimentului, fără dublarea intrărilor din baseline și JSONL; afișează separat alocările și valoarea comunicată a achiziției, fără a le însuma. Păstrează situația inițială și adaugă noutățile în cronologie; nu interpreta null ca zero."
+  }
 }
