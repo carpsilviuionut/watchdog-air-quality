@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-12-20",
+  "plan_id": "craiova-pica-2026",
+  "title": "Planul integrat de calitate a aerului pentru municipiul Craiova",
+  "authority": "Primăria Municipiului Craiova",
+  "territory": "Municipiul Craiova",
+  "stage": "in_elaborare_anuntata",
+  "pollutants": [
+    "NO2",
+    "NOx",
+    "PM10"
+  ],
+  "legal_basis_as_announced": "HG nr. 257/2015, art. 13 alin. (1)",
+  "commission": {
+    "act": "Dispoziția primarului nr. 2881/24.09.2026",
+    "date": "2026-09-24",
+    "full_text_verified": false
+  },
+  "study": {
+    "initial_budget_lei": 421000,
+    "reported_procurement_amount_lei": 175000,
+    "source_event_id": "pica-2026-10-29-study-cost",
+    "contract_number": null,
+    "contractor": null,
+    "vat_basis": null,
+    "delivery_deadline": null,
+    "reception_confirmed": null
+  },
+  "draft_url": null,
+  "consultation_start": null,
+  "consultation_deadline": null,
+  "approval_date": null,
+  "implementation_start": null,
+  "measures_budget_lei": null,
+  "limitations": "Documentele consultate confirmă inițierea elaborării și declarația privind achiziția studiului, nu aprobarea planului sau executarea măsurilor. Calendarul, contractul, inventarul de emisii și măsurile concrete nu au fost identificate în aceste surse. Null înseamnă neconfirmat, nu inexistent.",
+  "sources": [
+    "https://primariacraiova.ro/ro/a/4091/prim%C4%83ria-municipiului-craiova-aduce-la-cuno%C8%99tin%C8%9Ba-opiniei-publice-c%C4%83-a-fost-ini%C8%9Biat%C4%83-elaborarea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova",
+    "https://www.primariacraiova.ro/ro/info/6b07fd1bb7960149448179.pdf#page=22",
+    "https://djmdj.anmap.gov.ro/anunt-privind-initierea-planului-integrat-de-calitate-a-aerului-pentru-municipiul-craiova-pentru-indicatorii-dioxid-azot-oxizi-de-azot-no2-nox-si-particule-in-suspensie-pm10-de-catre-primaria-mun/"
+  ],
+  "initial_event_ids": [
+    "pica-2026-09-24-commission",
+    "pica-2026-10-29-study-cost",
+    "pica-2026-12-07-notice",
+    "pica-2026-12-11-pollutants"
+  ],
+  "chronology_path": "chronology.jsonl"
+}
